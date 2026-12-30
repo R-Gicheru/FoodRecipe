@@ -7,9 +7,11 @@ import {
     StyleSheet,
     ActivityIndicator,
   } from "react-native";
-  import React, { useEffect, useState } from "react";
+  import React, { useState } from "react";
   import AsyncStorage from "@react-native-async-storage/async-storage";
-  import { useNavigation } from "@react-navigation/native";
+  import { useDispatch } from "react-redux";
+  import { removeFavorite } from "../redux/favoritesSlice";
+  import { useNavigation, useFocusEffect } from "@react-navigation/native";
   import {
     widthPercentageToDP as wp,
     heightPercentageToDP as hp,
@@ -17,30 +19,48 @@ import {
   
   export default function MyRecipeScreen() {
     const navigation = useNavigation();
+    const dispatch = useDispatch();
     const [recipes, setrecipes] = useState([]);
     const [loading, setLoading] = useState(true);
   
-    useEffect(() => {
+    // Runs every time this screen is shown, so a newly saved recipe appears
+    useFocusEffect(React.useCallback(() => {
       const fetchrecipes = async () => {
-        
-        };
+        try {
+          const raw = await AsyncStorage.getItem("customrecipes");
+          if (raw) {
+            setrecipes(JSON.parse(raw));
+          }
+        } catch (error) {
+          console.error("Error loading recipes:", error);
+        }
+        setLoading(false);
+      };
   
       fetchrecipes();
-    }, []);
+    }, []));
   
     const handleAddrecipe = () => {
-
+      navigation.navigate("RecipesFormScreen");
     };
   
     const handlerecipeClick = (recipe) => {
-
+      navigation.navigate("CustomRecipesScreen", { recipe });
     };
     const deleterecipe = async (index) => {
-    
+      try {
+        const updatedrecipes = [...recipes];
+        updatedrecipes.splice(index, 1);
+        await AsyncStorage.setItem("customrecipes", JSON.stringify(updatedrecipes));
+        setrecipes(updatedrecipes);
+        dispatch(removeFavorite(recipes[index].idFood)); // Drop it from favorites too
+      } catch (error) {
+        console.error("Error deleting recipe:", error);
+      }
     };
   
     const editrecipe = (recipe, index) => {
-
+      navigation.navigate("RecipesFormScreen", { recipeToEdit: recipe, recipeIndex: index });
     };
   
     return (
@@ -51,7 +71,7 @@ import {
         </TouchableOpacity>
   
         <TouchableOpacity onPress={handleAddrecipe} style={styles.addButton}>
-          <Text style={styles.addButtonText}>Add New recipe</Text>
+          <Text style={styles.addButtonText}>Add New Recipe</Text>
         </TouchableOpacity>
   
         {loading ? (
@@ -64,17 +84,23 @@ import {
               recipes.map((recipe, index) => (
                 <View key={index} style={styles.recipeCard} testID="recipeCard">
                   <TouchableOpacity testID="handlerecipeBtn" onPress={() => handlerecipeClick(recipe)}>
-                  
+                    {recipe.image ? (
+                      <Image source={{ uri: recipe.image }} style={styles.recipeImage} />
+                    ) : null}
                     <Text style={styles.recipeTitle}>{recipe.title}</Text>
                     <Text style={styles.recipeDescription} testID="recipeDescp">
-                  
+                      {recipe.instructions ? recipe.instructions.slice(0, 50) + "..." : ""}
                     </Text>
                   </TouchableOpacity>
   
                   {/* Edit and Delete Buttons */}
                   <View style={styles.actionButtonsContainer} testID="editDeleteButtons">
-                    
-                
+                    <TouchableOpacity onPress={() => editrecipe(recipe, index)} style={styles.editButton}>
+                      <Text style={styles.editButtonText}>Edit</Text>
+                    </TouchableOpacity>
+                    <TouchableOpacity onPress={() => deleterecipe(index)} style={styles.deleteButton}>
+                      <Text style={styles.deleteButtonText}>Delete</Text>
+                    </TouchableOpacity>
                   </View>
                 </View>
               ))
@@ -103,9 +129,10 @@ import {
       padding: wp(.7),
       alignItems: "center",
       borderRadius: 5,
-      width:300,
-     marginLeft:500
-      // marginBottom: hp(2),
+      width: 300,
+      maxWidth: "100%",
+      alignSelf: "center",
+      marginBottom: hp(2),
     },
     addButtonText: {
       color: "#fff",
@@ -128,8 +155,9 @@ import {
       marginTop: hp(5),
     },
     recipeCard: {
-      width: 400, // Make recipe card width more compact
-      height: 300, // Adjust the height of the card to fit content
+      width: "100%", // Fill a phone screen...
+      maxWidth: 400, // ...but stay compact on a wide one
+      minHeight: 300, // Adjust the height of the card to fit content
       backgroundColor: "#fff",
       padding: wp(3),
       borderRadius: 8,
@@ -141,7 +169,7 @@ import {
       elevation: 3, // for Android shadow
     },
     recipeImage: {
-      width: 300, // Set width for recipe image
+      width: "100%", // Fit the image inside the card
       height: 150, // Adjust height of the image
       borderRadius: 8,
       marginBottom: hp(1),

@@ -1,24 +1,54 @@
 import { View,Text,TextInput,TouchableOpacity,Image,StyleSheet,} from "react-native";
 import React, { useState } from "react";
+import { useDispatch } from "react-redux";
+import { updateFavorite } from "../redux/favoritesSlice";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {widthPercentageToDP as wp,heightPercentageToDP as hp,} from "react-native-responsive-screen";
 
 export default function RecipesFormScreen({ route, navigation }) {
+  const dispatch = useDispatch();
   const { recipeToEdit, recipeIndex, onrecipeEdited } = route.params || {};
   const [title, setTitle] = useState(recipeToEdit ? recipeToEdit.title : "");
   const [image, setImage] = useState(recipeToEdit ? recipeToEdit.image : "");
-  const [description, setDescription] = useState(
-    recipeToEdit ? recipeToEdit.description : ""
+  const [ingredients, setIngredients] = useState(
+    recipeToEdit ? recipeToEdit.ingredients : ""
+  );
+  const [instructions, setInstructions] = useState(
+    recipeToEdit ? recipeToEdit.instructions : ""
   );
 
   const saverecipe = async () => {
- 
+    try {
+      // Keep the same idFood when editing, so a favorite still matches its recipe
+      const newrecipe = {
+        idFood: recipeToEdit ? recipeToEdit.idFood : Date.now().toString(),
+        title,
+        image,
+        ingredients,
+        instructions,
+      };
+
+      const raw = await AsyncStorage.getItem("customrecipes");
+      const recipes = raw ? JSON.parse(raw) : [];
+
+      if (recipeToEdit) {
+        recipes[recipeIndex] = newrecipe;
+      } else {
+        recipes.push(newrecipe);
+      }
+
+      await AsyncStorage.setItem("customrecipes", JSON.stringify(recipes));
+      dispatch(updateFavorite(newrecipe)); // Refresh its copy in favorites, if it has one
+      navigation.goBack();
+    } catch (error) {
+      console.error("Error saving recipe:", error);
+    }
   };
 
   return (
     <View style={styles.container}>
       <TextInput
-        placeholder="Title"
+        placeholder="Recipe name"
         value={title}
         onChangeText={setTitle}
         style={styles.input}
@@ -35,15 +65,23 @@ export default function RecipesFormScreen({ route, navigation }) {
         <Text style={styles.imagePlaceholder}>Upload Image URL</Text>
       )}
       <TextInput
-        placeholder="Description"
-        value={description}
-        onChangeText={setDescription}
+        placeholder="Ingredients (one per line)"
+        value={ingredients}
+        onChangeText={setIngredients}
         multiline={true}
         numberOfLines={4}
-        style={[styles.input, { height: hp(20), textAlignVertical: "top" }]}
+        style={[styles.input, { height: hp(12), textAlignVertical: "top" }]}
+      />
+      <TextInput
+        placeholder="Instructions (step by step)"
+        value={instructions}
+        onChangeText={setInstructions}
+        multiline={true}
+        numberOfLines={4}
+        style={[styles.input, { height: hp(12), textAlignVertical: "top" }]}
       />
       <TouchableOpacity onPress={saverecipe} style={styles.saveButton}>
-        <Text style={styles.saveButtonText}>Save recipe</Text>
+        <Text style={styles.saveButtonText}>Save Recipe</Text>
       </TouchableOpacity>
     </View>
   );

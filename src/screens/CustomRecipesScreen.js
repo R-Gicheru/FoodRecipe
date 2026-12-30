@@ -28,7 +28,9 @@ import {
     );
     console.log('favoriteRecipe from custom',favoriteRecipe);
     
-    const isFavourite = favoriteRecipe.includes(recipe.idCategory); // Adjust this according to your recipe structure
+    const isFavourite = favoriteRecipe?.some(
+      (favrecipe) => favrecipe.idFood === recipe?.idFood
+    );
   
     if (!recipe) {
       return (
@@ -75,8 +77,12 @@ import {
         <View style={styles.contentContainer} testID="contentContainer">
         <Text style={styles.recipeTitle}>{recipe.title}</Text>
   <View style={styles.sectionContainer}>
-    <Text style={styles.sectionTitle}>Content</Text>
-    <Text style={styles.contentText}>{recipe.description}</Text>
+    <Text style={styles.sectionTitle}>Ingredients</Text>
+    <Text style={styles.contentText}>{recipe.ingredients}</Text>
+  </View>
+  <View style={styles.sectionContainer}>
+    <Text style={styles.sectionTitle}>Instructions</Text>
+    <Text style={styles.contentText}>{recipe.instructions}</Text>
   </View>
         </View>
       </ScrollView>

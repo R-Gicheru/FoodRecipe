@@ -17,6 +17,30 @@ import {
 export default function FavoriteScreen() {
   const navigation = useNavigation();
 
+  // Your own recipes use title and image; the built-in ones use recipeName and recipeImage
+  const openRecipe = (item) => {
+    if (item.recipeName) {
+      navigation.navigate("RecipeDetail", item);
+    } else {
+      navigation.navigate("CustomRecipesScreen", { recipe: item });
+    }
+  };
+
+  const renderItem = ({ item }) => {
+    const name = item.recipeName || item.title || "";
+    return (
+      <TouchableOpacity style={styles.cardContainer} onPress={() => openRecipe(item)}>
+        <Image
+          source={{ uri: item.recipeImage || item.image }}
+          style={styles.recipeImage}
+        />
+        <Text style={styles.recipeTitle}>
+          {name.length > 20 ? name.slice(0, 20) + "..." : name}
+        </Text>
+      </TouchableOpacity>
+    );
+  };
+
   // Assuming you have a similar structure for recipes in your Redux store
   const favoriteRecipes = useSelector((state) => state.favorites);
   const favoriteRecipesList = favoriteRecipes?.favoriterecipes || [];
@@ -38,7 +62,7 @@ export default function FavoriteScreen() {
             borderRadius: 5,
             marginTop: 10,
             width: 100,
-            alignItems: "center ",
+            alignItems: "center",
           }}
         >
           <Text style={{ color: "#fff" }}>Go back</Text>
@@ -73,6 +97,14 @@ export default function FavoriteScreen() {
       >
         <Text style={{ color: "#fff" }}>Go back</Text>
       </TouchableOpacity>
+
+      <FlatList
+        data={favoriteRecipesList}
+        renderItem={renderItem}
+        keyExtractor={(item) => item.idFood}
+        contentContainerStyle={styles.listContentContainer}
+      />
+
     
     </>
   );

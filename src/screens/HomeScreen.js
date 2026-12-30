@@ -102,6 +102,10 @@ export default function HomeScreen() {
       recipeInstructions: "Preheat the oven to 150C/300F/Gas 2.\r\nToss the beef and flour together in a bowl with some salt and black pepper.\r\nHeat a large casserole until hot, add half of the rapeseed oil and enough of the beef to just cover the bottom of the casserole.\r\nFry until browned on each side, then remove and set aside. Repeat with the remaining oil and beef.\r\nReturn the beef to the pan, add the wine and cook until the volume of liquid has reduced by half, then add the stock, onion, carrots, thyme and mustard, and season well with salt and pepper.\r\nCover with a lid and place in the oven for two hours.\r\nRemove from the oven, check the seasoning and set aside to cool. Remove the thyme.\r\nWhen the beef is cool and you're ready to assemble the pie, preheat the oven to 200C/400F/Gas 6.\r\nTransfer the beef to a pie dish, brush the rim with the beaten egg yolks and lay the pastry over the top. Brush the top of the pastry with more beaten egg.\r\nTrim the pastry so there is just enough excess to crimp the edges, then place in the oven and bake for 30 minutes, or until the pastry is golden-brown and cooked through.\r\nFor the green beans, bring a saucepan of salted water to the boil, add the beans and cook for 4-5 minutes, or until just tender.\r\nDrain and toss with the butter, then season with black pepper.\r\nTo serve, place a large spoonful of pie onto each plate with some green beans alongside.",
       recipeImage: "https://images.unsplash.com/photo-1587248720327-8eb72564be1e?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_01",
+      cookingTime: "180 Mins",
+      servings: "4 Servings",
+      calories: "720 Cal",
+      difficulty: "Hard",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "British",
@@ -180,6 +184,10 @@ export default function HomeScreen() {
       recipeName: "Beef Banh Mi Bowls with Sriracha Mayo, Carrot & Pickled Cucumber",
       recipeImage: "https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_02",
+      cookingTime: "40 Mins",
+      servings: "2 Servings",
+      calories: "680 Cal",
+      difficulty: "Medium",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "Vietnamese",
@@ -236,6 +244,10 @@ export default function HomeScreen() {
       recipeInstructions:"To cook Beef Brisket Pot Roast, preheat the oven to 160°C (320°F) and season a 1.5kg beef brisket with 2 tsp salt, 1 tsp pepper, 1 tsp garlic powder, and 1 tsp onion powder. Heat 2 tbsp olive oil in a large oven-safe pot over medium-high heat, sear the brisket on all sides, then set it aside. In the same pot, sauté 2 chopped onions, 4 chopped carrots, and 3 minced garlic cloves until softened. Pour in 250ml red wine, deglaze the pot by scraping up the browned bits, and simmer for 2-3 minutes. Add 500ml beef stock and 3 sprigs of thyme, then return the brisket to the pot. Cover and cook in the oven for 3-4 hours until the meat is tender. Let the brisket rest for 10-15 minutes before slicing, and serve with the vegetables and sauce from the pot.",
       recipeImage: "https://images.unsplash.com/photo-1622003184404-bc0c66144534?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_03",
+      cookingTime: "240 Mins",
+      servings: "6 Servings",
+      calories: "610 Cal",
+      difficulty: "Medium",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "American",
@@ -301,6 +313,10 @@ export default function HomeScreen() {
               recipeInstructions: "Heat a large casserole pan and add 1 tbsp goose fat. Season the beef and fry until golden brown, about 3-5 mins, then turn over and fry the other side until the meat is browned all over, adding more fat if necessary. Do this in 2-3 batches, transferring the meat to a colander set over a bowl when browned.\r\nIn the same pan, fry the bacon, shallots or pearl onions, mushrooms, garlic and bouquet garni until lightly browned. Mix in the tomato purée and cook for a few mins, stirring into the mixture. This enriches the bourguignon and makes a great base for the stew. Then return the beef and any drained juices to the pan and stir through.\r\nPour over the wine and about 100ml water so the meat bobs up from the liquid, but isn’t completely covered. Bring to the boil and use a spoon to scrape the caramelised cooking juices from the bottom of the pan – this will give the stew more flavour.\r\nHeat oven to 150C/fan 130C/gas 2. Make a cartouche: tear off a square of foil slightly larger than the casserole, arrange it in the pan so it covers the top of the stew and trim away any excess foil. Then cook for 3 hrs. If the sauce looks watery, remove the beef and veg with a slotted spoon, and set aside. Cook the sauce over a high heat for a few mins until the sauce has thickened a little, then return the beef and vegetables to the pan.\r\nTo make the celeriac mash, peel the celeriac and cut into cubes. Heat the olive oil in a large frying pan. Tip in the celeriac and fry for 5 mins until it turns golden. Season well with salt and pepper. Stir in the rosemary, thyme, bay and cardamom pods, then pour over 200ml water, enough to nearly cover the celeriac. Turn the heat to low, partially cover the pan and leave to simmer for 25-30 mins.\r\nAfter 25-30 mins, the celeriac should be soft and most of the water will have evaporated. Drain away any remaining water, then remove the herb sprigs, bay and cardamom pods. Lightly crush with a potato masher, then finish with a glug of olive oil and season to taste. Spoon the beef bourguignon into serving bowls and place a large spoonful of the celeriac mash on top. Garnish with one of the bay leaves, if you like.",
       recipeImage: "https://images.unsplash.com/photo-1548869206-93b036288d7e?q=80&w=1895&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_04",
+      cookingTime: "240 Mins",
+      servings: "6 Servings",
+      calories: "650 Cal",
+      difficulty: "Hard",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "French",
@@ -366,6 +382,10 @@ export default function HomeScreen() {
       recipeName: "Beef Stroganoff",
       recipeImage: "https://images.unsplash.com/photo-1726677730666-fdc08a8da464?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_05",
+      cookingTime: "35 Mins",
+      servings: "4 Servings",
+      calories: "540 Cal",
+      difficulty: "Medium",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "Russian",
@@ -423,6 +443,10 @@ export default function HomeScreen() {
       recipeName: "Beef Tacos",
       recipeImage: "https://images.unsplash.com/photo-1619221882161-95135fca04e4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "beef_06",
+      cookingTime: "25 Mins",
+      servings: "3 Servings",
+      calories: "520 Cal",
+      difficulty: "Easy",
       alternateDrink: null,
       recipeCategory: "Beef",
       recipeOrigin: "Mexican",
@@ -481,6 +505,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Curry",
       recipeImage: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_01",
+      cookingTime: "45 Mins",
+      servings: "4 Servings",
+      calories: "430 Cal",
+      difficulty: "Medium",
       recipeCategory: "Chicken",
       recipeOrigin: "Indian",
       cookingDescription: "Cook chicken with spices, tomatoes, and onions until tender.",
@@ -517,6 +545,10 @@ export default function HomeScreen() {
 
       recipeImage: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_02",
+      cookingTime: "35 Mins",
+      servings: "2 Servings",
+      calories: "890 Cal",
+      difficulty: "Medium",
       recipeCategory: "Chicken",
       recipeOrigin: "Italian",
       cookingDescription: "Cook chicken with Alfredo sauce and serve with pasta.",
@@ -544,6 +576,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Parmesan",
       recipeImage: "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_03",
+      cookingTime: "45 Mins",
+      servings: "2 Servings",
+      calories: "640 Cal",
+      difficulty: "Medium",
       recipeCategory: "Chicken",
       recipeOrigin: "Italian",
       cookingDescription: "Bread and fry chicken cutlets, then top with marinara sauce and cheese.",
@@ -571,6 +607,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Teriyaki",
       recipeImage: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_04",
+      cookingTime: "20 Mins",
+      servings: "2 Servings",
+      calories: "380 Cal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "Japanese",
       cookingDescription: "Marinate chicken in teriyaki sauce and grill until cooked.",
@@ -594,6 +634,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Fajitas",
       recipeImage: "https://images.unsplash.com/photo-1689773976415-293dd893f77e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_05",
+      cookingTime: "25 Mins",
+      servings: "2 Servings",
+      calories: "410 Cal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "Mexican",
       cookingDescription: "Cook chicken with bell peppers and onions, serve in tortillas.",
@@ -621,6 +665,10 @@ export default function HomeScreen() {
       recipeName: "Chicken Caesar Salad",
       recipeImage: "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_06",
+      cookingTime: "25 Mins",
+      servings: "2 Servings",
+      calories: "480 Cal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "American",
       cookingDescription: "Grill chicken and toss with romaine lettuce, croutons, and Caesar dressing.",
@@ -652,6 +700,10 @@ export default function HomeScreen() {
       recipeName: "Buffalo Chicken Wings",
       recipeImage: "https://images.unsplash.com/photo-1608039755401-742074f0548d?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_07",
+      cookingTime: "55 Mins",
+      servings: "4 Servings",
+      calories: "560 Cal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "American",
       cookingDescription: "Deep-fry chicken wings and toss in buffalo sauce.",
@@ -675,6 +727,10 @@ export default function HomeScreen() {
       recipeName: "Chicken and Rice",
       recipeImage: "https://images.unsplash.com/photo-1617651523904-8768096faf40?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       recipeId: "chicken_08",
+      cookingTime: "45 Mins",
+      servings: "4 Servings",
+      calories: "590 Cal",
+      difficulty: "Easy",
       recipeCategory: "Chicken",
       recipeOrigin: "American",
       cookingDescription: "Cook chicken with rice and seasonings in a single pot.",
@@ -691,6 +747,590 @@ export default function HomeScreen() {
         {
           ingredientName: "Chicken Broth",
           measure: "2 cups"
+        }
+      ],
+    },
+    {
+      idCategory: "3",
+      idFood:'15',
+      category:'Dessert',
+      recipeName: "Chocolate Mug Brownie",
+      recipeInstructions: "1. Stir the flour, sugar, cocoa powder and salt together in a large microwave-safe mug.\n2. Add the milk and oil and mix until there are no dry lumps.\n3. Scatter the chocolate chips on top.\n4. Microwave on high for 60-90 seconds, until the top is set but the middle is still soft.\n5. Leave to cool for 2 minutes before eating, as the centre will be very hot.",
+      recipeImage: "https://www.themealdb.com/images/category/dessert.png",
+      recipeId: "dessert_01",
+      cookingTime: "5 Mins",
+      servings: "1 Serving",
+      calories: "480 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Dessert",
+      recipeOrigin: "American",
+      cookingDescription: "Mix everything in a mug and microwave for a quick, gooey chocolate treat.",
+      recipeTags: "Chocolate,Quick",
+      ingredients: [
+        {
+          ingredientName: "Plain Flour",
+          measure: "4 tbs"
+        },
+        {
+          ingredientName: "Sugar",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Cocoa Powder",
+          measure: "2 tbs"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "pinch"
+        },
+        {
+          ingredientName: "Milk",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Vegetable Oil",
+          measure: "2 tbs"
+        },
+        {
+          ingredientName: "Chocolate Chips",
+          measure: "1 tbs"
+        }
+      ],
+    },
+    {
+      idCategory: "4",
+      idFood:'16',
+      category:'Lamb',
+      recipeName: "Rosemary Lamb Chops",
+      recipeInstructions: "1. Mix the olive oil, garlic, rosemary, lemon juice, salt and pepper in a large bowl.\n2. Add the lamb chops, turn to coat, and leave to marinate for 15 minutes.\n3. Heat a heavy pan over medium-high heat until very hot.\n4. Cook the chops for 3-4 minutes on each side for medium.\n5. Rest for 5 minutes before serving.",
+      recipeImage: "https://www.themealdb.com/images/category/lamb.png",
+      recipeId: "lamb_01",
+      cookingTime: "30 Mins",
+      servings: "4 Servings",
+      calories: "460 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Lamb",
+      recipeOrigin: "Mediterranean",
+      cookingDescription: "Marinate lamb chops in garlic, rosemary and lemon, then sear until golden.",
+      recipeTags: "Grilled,Meat",
+      ingredients: [
+        {
+          ingredientName: "Lamb Chops",
+          measure: "8 pieces"
+        },
+        {
+          ingredientName: "Olive Oil",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "3 cloves minced"
+        },
+        {
+          ingredientName: "Rosemary",
+          measure: "2 tbs chopped"
+        },
+        {
+          ingredientName: "Lemon",
+          measure: "1 juiced"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "1 tsp"
+        },
+        {
+          ingredientName: "Pepper",
+          measure: "1/2 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "5",
+      idFood:'17',
+      category:'Miscellaneous',
+      recipeName: "Vegetable Fried Rice",
+      recipeInstructions: "1. Heat half the oil in a wok, scramble the eggs until just set, then set aside.\n2. Add the remaining oil and fry the carrot for 3 minutes.\n3. Add the peas and garlic and cook for 1 minute.\n4. Add the chilled rice and stir-fry for 4-5 minutes, breaking up any clumps, until steaming hot.\n5. Stir in the soy sauce, eggs and spring onions, then serve.",
+      recipeImage: "https://www.themealdb.com/images/category/miscellaneous.png",
+      recipeId: "miscellaneous_01",
+      cookingTime: "20 Mins",
+      servings: "3 Servings",
+      calories: "390 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Miscellaneous",
+      recipeOrigin: "Chinese",
+      cookingDescription: "Stir-fry cold cooked rice with vegetables, egg and soy sauce.",
+      recipeTags: "Rice,Quick",
+      ingredients: [
+        {
+          ingredientName: "Cooked Rice",
+          measure: "3 cups, chilled"
+        },
+        {
+          ingredientName: "Eggs",
+          measure: "2 beaten"
+        },
+        {
+          ingredientName: "Carrot",
+          measure: "1 diced"
+        },
+        {
+          ingredientName: "Peas",
+          measure: "1/2 cup"
+        },
+        {
+          ingredientName: "Spring Onions",
+          measure: "3 sliced"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "2 cloves minced"
+        },
+        {
+          ingredientName: "Soy Sauce",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Vegetable Oil",
+          measure: "2 tbs"
+        }
+      ],
+    },
+    {
+      idCategory: "6",
+      idFood:'18',
+      category:'Pasta',
+      recipeName: "Spaghetti Aglio e Olio",
+      recipeInstructions: "1. Cook the spaghetti in salted boiling water until al dente. Save 1 cup of the cooking water, then drain.\n2. Warm the olive oil and garlic in a large pan over low heat until the garlic is pale gold.\n3. Stir in the chilli flakes for 30 seconds.\n4. Add the spaghetti and half the saved water, tossing until glossy. Add more water if it looks dry.\n5. Stir in the parsley and serve straight away.",
+      recipeImage: "https://www.themealdb.com/images/category/pasta.png",
+      recipeId: "pasta_01",
+      cookingTime: "20 Mins",
+      servings: "4 Servings",
+      calories: "510 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Pasta",
+      recipeOrigin: "Italian",
+      cookingDescription: "Toss spaghetti with golden garlic, chilli flakes and olive oil.",
+      recipeTags: "Pasta,Quick",
+      ingredients: [
+        {
+          ingredientName: "Spaghetti",
+          measure: "400g"
+        },
+        {
+          ingredientName: "Olive Oil",
+          measure: "100ml"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "6 cloves thinly sliced"
+        },
+        {
+          ingredientName: "Chilli Flakes",
+          measure: "1 tsp"
+        },
+        {
+          ingredientName: "Parsley",
+          measure: "4 tbs chopped"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "to taste"
+        }
+      ],
+    },
+    {
+      idCategory: "7",
+      idFood:'19',
+      category:'Pork',
+      recipeName: "Honey Garlic Pork Chops",
+      recipeInstructions: "1. Mix the honey, soy sauce and garlic in a small bowl.\n2. Season the pork chops with pepper.\n3. Heat the oil in a pan over medium-high heat and cook the chops for 4-5 minutes on each side, until they reach 63°C (145°F) inside. Set aside.\n4. Lower the heat, melt the butter, pour in the sauce and simmer for 2-3 minutes until sticky.\n5. Return the chops to the pan, coat in the sauce, and rest for 3 minutes before serving.",
+      recipeImage: "https://www.themealdb.com/images/category/pork.png",
+      recipeId: "pork_01",
+      cookingTime: "25 Mins",
+      servings: "4 Servings",
+      calories: "420 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Pork",
+      recipeOrigin: "American",
+      cookingDescription: "Pan-fry pork chops and coat them in a sticky honey garlic sauce.",
+      recipeTags: "Meat,Sticky",
+      ingredients: [
+        {
+          ingredientName: "Pork Chops",
+          measure: "4 boneless"
+        },
+        {
+          ingredientName: "Honey",
+          measure: "4 tbs"
+        },
+        {
+          ingredientName: "Soy Sauce",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "4 cloves minced"
+        },
+        {
+          ingredientName: "Olive Oil",
+          measure: "1 tbs"
+        },
+        {
+          ingredientName: "Butter",
+          measure: "1 tbs"
+        },
+        {
+          ingredientName: "Pepper",
+          measure: "1/2 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "8",
+      idFood:'20',
+      category:'Seafood',
+      recipeName: "Garlic Butter Prawns",
+      recipeInstructions: "1. Pat the prawns dry and season with the salt and paprika.\n2. Melt half the butter in a large pan over medium-high heat.\n3. Cook the prawns for 1-2 minutes on each side, until pink and opaque.\n4. Add the garlic and remaining butter and cook for 1 minute.\n5. Stir in the lemon juice and parsley, then serve with bread or rice.",
+      recipeImage: "https://www.themealdb.com/images/category/seafood.png",
+      recipeId: "seafood_01",
+      cookingTime: "15 Mins",
+      servings: "4 Servings",
+      calories: "260 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Seafood",
+      recipeOrigin: "Mediterranean",
+      cookingDescription: "Cook prawns in garlic butter and finish with lemon and parsley.",
+      recipeTags: "Seafood,Quick",
+      ingredients: [
+        {
+          ingredientName: "Raw Prawns",
+          measure: "600g peeled"
+        },
+        {
+          ingredientName: "Butter",
+          measure: "4 tbs"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "5 cloves minced"
+        },
+        {
+          ingredientName: "Lemon",
+          measure: "1 juiced"
+        },
+        {
+          ingredientName: "Paprika",
+          measure: "1/2 tsp"
+        },
+        {
+          ingredientName: "Parsley",
+          measure: "2 tbs chopped"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "1/2 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "9",
+      idFood:'21',
+      category:'Side',
+      recipeName: "Crispy Roast Potatoes",
+      recipeInstructions: "1. Preheat the oven to 200°C (400°F) and heat the oil in a roasting tin for 5 minutes.\n2. Cut the potatoes into large chunks and boil in salted water for 10 minutes.\n3. Drain well, then shake the pan to roughen the edges.\n4. Carefully tip the potatoes into the hot oil, turn to coat, and add the garlic and rosemary.\n5. Roast for 45-50 minutes, turning halfway, until golden and crisp. Season and serve.",
+      recipeImage: "https://www.themealdb.com/images/category/side.png",
+      recipeId: "side_01",
+      cookingTime: "70 Mins",
+      servings: "6 Servings",
+      calories: "280 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Side",
+      recipeOrigin: "British",
+      cookingDescription: "Parboil potatoes, rough up the edges, and roast until crisp.",
+      recipeTags: "Roast,Classic",
+      ingredients: [
+        {
+          ingredientName: "Potatoes",
+          measure: "1.5kg peeled"
+        },
+        {
+          ingredientName: "Vegetable Oil",
+          measure: "5 tbs"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "4 cloves unpeeled"
+        },
+        {
+          ingredientName: "Rosemary",
+          measure: "2 sprigs"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "2 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "10",
+      idFood:'22',
+      category:'Starter',
+      recipeName: "Tomato and Basil Bruschetta",
+      recipeInstructions: "1. Mix the tomatoes, basil, vinegar, salt and 2 tablespoons of the oil. Leave for 5 minutes.\n2. Brush the bread with the remaining oil and toast until golden on both sides.\n3. Rub one side of each slice with the cut garlic.\n4. Spoon the tomatoes on top and serve immediately.",
+      recipeImage: "https://www.themealdb.com/images/category/starter.png",
+      recipeId: "starter_01",
+      cookingTime: "15 Mins",
+      servings: "4 Servings",
+      calories: "190 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Starter",
+      recipeOrigin: "Italian",
+      cookingDescription: "Top toasted garlic bread with fresh tomatoes and basil.",
+      recipeTags: "Fresh,Quick",
+      ingredients: [
+        {
+          ingredientName: "Baguette",
+          measure: "1 sliced"
+        },
+        {
+          ingredientName: "Tomatoes",
+          measure: "5 ripe, diced"
+        },
+        {
+          ingredientName: "Basil",
+          measure: "10 leaves torn"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "1 clove halved"
+        },
+        {
+          ingredientName: "Olive Oil",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Balsamic Vinegar",
+          measure: "1 tsp"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "1/2 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "11",
+      idFood:'23',
+      category:'Vegan',
+      recipeName: "Chickpea Coconut Curry",
+      recipeInstructions: "1. Heat the oil in a large pan and cook the onion for 5 minutes until soft.\n2. Add the garlic, ginger and curry powder and stir for 1 minute.\n3. Pour in the tomatoes and coconut milk, then add the chickpeas and salt.\n4. Simmer for 20 minutes until thickened.\n5. Stir in the spinach until wilted and serve with rice.",
+      recipeImage: "https://www.themealdb.com/images/category/vegan.png",
+      recipeId: "vegan_01",
+      cookingTime: "35 Mins",
+      servings: "4 Servings",
+      calories: "410 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Vegan",
+      recipeOrigin: "Indian",
+      cookingDescription: "Simmer chickpeas and spinach in a spiced coconut and tomato sauce.",
+      recipeTags: "Spicy,Curry",
+      ingredients: [
+        {
+          ingredientName: "Chickpeas",
+          measure: "2 x 400g cans, drained"
+        },
+        {
+          ingredientName: "Coconut Milk",
+          measure: "400ml"
+        },
+        {
+          ingredientName: "Chopped Tomatoes",
+          measure: "400g can"
+        },
+        {
+          ingredientName: "Onion",
+          measure: "1 chopped"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "3 cloves minced"
+        },
+        {
+          ingredientName: "Ginger",
+          measure: "1 tbs grated"
+        },
+        {
+          ingredientName: "Curry Powder",
+          measure: "2 tbs"
+        },
+        {
+          ingredientName: "Spinach",
+          measure: "150g"
+        },
+        {
+          ingredientName: "Vegetable Oil",
+          measure: "2 tbs"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "1 tsp"
+        }
+      ],
+    },
+    {
+      idCategory: "12",
+      idFood:'24',
+      category:'Vegetarian',
+      recipeName: "Stuffed Bell Peppers",
+      recipeInstructions: "1. Preheat the oven to 190°C (375°F).\n2. Cut the tops off the peppers, remove the seeds, and stand them in an oiled baking dish.\n3. Mix the rice, beans, sweetcorn, salsa, cumin and half the cheese.\n4. Fill the peppers, cover with foil and bake for 30 minutes.\n5. Remove the foil, top with the remaining cheese and bake for 10 more minutes until melted.",
+      recipeImage: "https://www.themealdb.com/images/category/vegetarian.png",
+      recipeId: "vegetarian_01",
+      cookingTime: "55 Mins",
+      servings: "4 Servings",
+      calories: "370 Cal",
+      difficulty: "Medium",
+      recipeCategory: "Vegetarian",
+      recipeOrigin: "Mexican",
+      cookingDescription: "Bake peppers filled with rice, black beans, sweetcorn and cheese.",
+      recipeTags: "Baked,Cheesy",
+      ingredients: [
+        {
+          ingredientName: "Bell Peppers",
+          measure: "4 large"
+        },
+        {
+          ingredientName: "Cooked Rice",
+          measure: "2 cups"
+        },
+        {
+          ingredientName: "Black Beans",
+          measure: "400g can, drained"
+        },
+        {
+          ingredientName: "Sweetcorn",
+          measure: "1 cup"
+        },
+        {
+          ingredientName: "Tomato Salsa",
+          measure: "1 cup"
+        },
+        {
+          ingredientName: "Cumin",
+          measure: "1 tsp"
+        },
+        {
+          ingredientName: "Vegetarian Cheddar",
+          measure: "120g grated"
+        },
+        {
+          ingredientName: "Olive Oil",
+          measure: "1 tbs"
+        }
+      ],
+    },
+    {
+      idCategory: "13",
+      idFood:'25',
+      category:'Breakfast',
+      recipeName: "Fluffy Pancakes",
+      recipeInstructions: "1. Whisk the flour, baking powder, sugar and salt in a large bowl.\n2. In a jug, beat the milk, egg and melted butter together.\n3. Pour the wet mix into the dry and stir until just combined. A few lumps are fine.\n4. Heat a lightly greased pan over medium heat and add 1/4 cup of batter for each pancake.\n5. Flip when bubbles appear, after about 2 minutes, and cook for 1-2 minutes more.",
+      recipeImage: "https://www.themealdb.com/images/category/breakfast.png",
+      recipeId: "breakfast_01",
+      cookingTime: "25 Mins",
+      servings: "4 Servings",
+      calories: "340 Cal",
+      difficulty: "Easy",
+      recipeCategory: "Breakfast",
+      recipeOrigin: "American",
+      cookingDescription: "Whisk a simple batter and cook until golden on both sides.",
+      recipeTags: "Sweet,Classic",
+      ingredients: [
+        {
+          ingredientName: "Plain Flour",
+          measure: "200g"
+        },
+        {
+          ingredientName: "Baking Powder",
+          measure: "1 tbs"
+        },
+        {
+          ingredientName: "Sugar",
+          measure: "2 tbs"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "1/4 tsp"
+        },
+        {
+          ingredientName: "Milk",
+          measure: "275ml"
+        },
+        {
+          ingredientName: "Egg",
+          measure: "1 large"
+        },
+        {
+          ingredientName: "Butter",
+          measure: "3 tbs melted"
+        }
+      ],
+    },
+    {
+      idCategory: "14",
+      idFood:'26',
+      category:'Goat',
+      recipeName: "Kenyan Goat Stew",
+      recipeInstructions: "1. Heat the oil in a heavy pot and brown the goat meat in batches. Set aside.\n2. Cook the onions in the same pot until golden, then add the garlic and ginger for 1 minute.\n3. Add the tomatoes and salt and cook until they break down into a sauce.\n4. Return the meat, cover with water, and simmer with the lid on for 75 minutes.\n5. Add the potatoes and carrots and cook for 20-25 minutes, until everything is tender.\n6. Stir in the coriander and serve with ugali, rice or chapati.",
+      recipeImage: "https://images.unsplash.com/photo-1619711667542-c049700dd9e0?q=80&w=1888&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      recipeId: "goat_01",
+      cookingTime: "120 Mins",
+      servings: "6 Servings",
+      calories: "450 Cal",
+      difficulty: "Medium",
+      recipeCategory: "Goat",
+      recipeOrigin: "Kenyan",
+      cookingDescription: "Slow-simmer goat meat with tomatoes, onions and potatoes until tender.",
+      recipeTags: "Stew,Meat",
+      ingredients: [
+        {
+          ingredientName: "Goat Meat",
+          measure: "1kg cubed"
+        },
+        {
+          ingredientName: "Onions",
+          measure: "2 chopped"
+        },
+        {
+          ingredientName: "Tomatoes",
+          measure: "4 chopped"
+        },
+        {
+          ingredientName: "Garlic",
+          measure: "4 cloves minced"
+        },
+        {
+          ingredientName: "Ginger",
+          measure: "1 tbs grated"
+        },
+        {
+          ingredientName: "Potatoes",
+          measure: "3 cubed"
+        },
+        {
+          ingredientName: "Carrots",
+          measure: "2 sliced"
+        },
+        {
+          ingredientName: "Vegetable Oil",
+          measure: "3 tbs"
+        },
+        {
+          ingredientName: "Coriander",
+          measure: "1/4 cup chopped"
+        },
+        {
+          ingredientName: "Salt",
+          measure: "2 tsp"
         }
       ],
     },
@@ -729,12 +1369,16 @@ export default function HomeScreen() {
         </View>
 
         <View testID="categoryList">
-       
+          <Categories
+            categories={categories}
+            activeCategory={activeCategory}
+            handleChangeCategory={handleChangeCategory}
+          />
         </View>
 
         <View testID="foodList">
-
-          </View>
+          <FoodItems foods={filteredfoods} categories={categories} />
+        </View>
       </ScrollView>
     </View>
   );

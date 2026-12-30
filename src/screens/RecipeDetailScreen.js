@@ -33,7 +33,7 @@ export default function RecipeDetailScreen(props) {
     >
       {/* recipe Image */}
       <View style={styles.imageContainer} testID="imageContainer">
-     
+        <Image source={{ uri: recipe.recipeImage }} style={styles.recipeImage} />
       </View>
 
       {/* Back Button and Favorite Button */}
@@ -66,25 +66,51 @@ export default function RecipeDetailScreen(props) {
             testID="recipeDetailsContainer"
           >
             <Text style={styles.recipeTitle} testID="recipeTitle">
-         
-              
-              </Text>
+              {recipe.recipeName}
+            </Text>
             <Text style={styles.recipeCategory} testID="recipeCategory">
-              </Text>
+              {recipe.recipeCategory}
+            </Text>
           </View>
           <View style={styles.miscContainer} testID="miscContainer">
-        
-      </View>
+            <View style={styles.miscItem}>
+              <Text style={styles.miscIcon}>🕒</Text>
+              <Text style={styles.miscText}>{recipe.cookingTime}</Text>
+            </View>
+            <View style={styles.miscItem}>
+              <Text style={styles.miscIcon}>👥</Text>
+              <Text style={styles.miscText}>{recipe.servings}</Text>
+            </View>
+            <View style={styles.miscItem}>
+              <Text style={styles.miscIcon}>🔥</Text>
+              <Text style={styles.miscText}>{recipe.calories}</Text>
+            </View>
+            <View style={styles.miscItem}>
+              <Text style={styles.miscIcon}>🎚️</Text>
+              <Text style={styles.miscText}>{recipe.difficulty}</Text>
+            </View>
+          </View>
 
       {/* Ingredients */}
       <View style={styles.sectionContainer}>
-     
+        <Text style={styles.sectionTitle}>Ingredients</Text>
+        <View style={styles.ingredientsList} testID="ingredientsList">
+          {(recipe.ingredients).map((i, index) => (
+            <View key={index} style={styles.ingredientItem}>
+              <View style={styles.ingredientBullet} />
+              <Text style={styles.ingredientText}>
+                {i.ingredientName} {i.measure}
+              </Text>
+            </View>
+          ))}
+        </View>
       </View>
 
       {/* Instructions */}
       <View style={styles.sectionContainer} testID="sectionContainer">
-        
-        </View>
+        <Text style={styles.sectionTitle}>Instructions</Text>
+        <Text style={styles.instructionsText}>{recipe.recipeInstructions}</Text>
+      </View>
           {/* Description */}
          
         </View>
@@ -229,13 +255,15 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-around",
     marginBottom: 20,
-    paddingHorizontal: wp(4),
   },
   miscItem: {
+    flex: 1, // Four equal boxes, so they always fit the screen
+    maxWidth: 150,
+    marginHorizontal: 3,
     alignItems: "center",
     backgroundColor: "#F5F5F5",
     paddingVertical: 10,
-    paddingHorizontal: 15,
+    paddingHorizontal: 2,
     borderRadius: 10,
     elevation: 3,
   },
@@ -244,7 +272,8 @@ const styles = StyleSheet.create({
     marginBottom: 5,
   },
   miscText: {
-    fontSize: hp(2),
+    fontSize: hp(1.7),
+    textAlign: "center",
     fontWeight: "600",
     fontFamily: "Lato",
   },
